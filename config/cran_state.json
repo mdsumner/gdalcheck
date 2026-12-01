@@ -20,6 +20,11 @@
     "MD5sum": "fd28d6c011f089f304d21b8f9a9b2e52"
   },
   {
+    "Package": "adarvmapsr",
+    "Version": "0.1.20",
+    "MD5sum": "0ab83ef07e4da62da77119e088af1c20"
+  },
+  {
     "Package": "adw",
     "Version": "0.4.2",
     "MD5sum": "90c1a144ed83adb974fffff8612c5f87"
@@ -301,13 +306,13 @@
   },
   {
     "Package": "BayesX",
-    "Version": "0.3-3",
-    "MD5sum": "cfbb93a442986179c2d938c298d15052"
+    "Version": "0.3-4",
+    "MD5sum": "17c680f0ab7501e6506118b556ea2bf6"
   },
   {
     "Package": "bcdata",
-    "Version": "0.5.3",
-    "MD5sum": "519e358a226c20b0b4784225e40e9be6"
+    "Version": "0.5.4",
+    "MD5sum": "712574595f048dc9c477909c88a5e0c6"
   },
   {
     "Package": "bcmaps",
@@ -336,8 +341,8 @@
   },
   {
     "Package": "BeeBDC",
-    "Version": "1.3.5",
-    "MD5sum": "bd78075ea3f35fd8e2cb94fb431ba53b"
+    "Version": "1.3.6",
+    "MD5sum": "4184d9e2c296f70b095ecb13a6b72016"
   },
   {
     "Package": "bespatial",
@@ -353,6 +358,11 @@
     "Package": "bfsMaps",
     "Version": "1.99.4",
     "MD5sum": "0e76d44d82eff8f12ff2858649604a8b"
+  },
+  {
+    "Package": "biasProxyR",
+    "Version": "0.1.0",
+    "MD5sum": "aa16a8135b4511e1bc3978cdccadb1bd"
   },
   {
     "Package": "BIEN",
@@ -476,8 +486,8 @@
   },
   {
     "Package": "BOLDNODE",
-    "Version": "1.0.1",
-    "MD5sum": "ccabd23736bdee36fbf5cce47436cd2e"
+    "Version": "1.0.2",
+    "MD5sum": "7e21ec2a18b25ab626ffbe9b160e0d67"
   },
   {
     "Package": "BoundaryStats",
@@ -516,8 +526,8 @@
   },
   {
     "Package": "camtrapR",
-    "Version": "3.1.0",
-    "MD5sum": "2ec387737cd052658b9a52da76ec1f28"
+    "Version": "3.1.1",
+    "MD5sum": "0f20ae462e2a65a267f0f7fc4ea38b25"
   },
   {
     "Package": "canadamaps",
@@ -531,8 +541,8 @@
   },
   {
     "Package": "cancensus",
-    "Version": "0.6.1",
-    "MD5sum": "9762e476e50c93cb66be04dfba3975a4"
+    "Version": "0.6.3",
+    "MD5sum": "8276c3d7cb46da799f6e4a3a94d4d2f4"
   },
   {
     "Package": "CAOP.RAA.2024",
@@ -626,8 +636,8 @@
   },
   {
     "Package": "cdmetapopR",
-    "Version": "1.0.0",
-    "MD5sum": "b89c73f8996efa6e50710b19cce11aa1"
+    "Version": "2.0.0",
+    "MD5sum": "78ac0f5e4afbafff0e2dbc03f5823014"
   },
   {
     "Package": "cdrcR",
@@ -656,8 +666,8 @@
   },
   {
     "Package": "censusindia",
-    "Version": "0.2.1",
-    "MD5sum": "3777904d8cf7a4b22e9b1b4cc86d921f"
+    "Version": "0.3.0",
+    "MD5sum": "28c2eea1d3a27640516f447127bb356b"
   },
   {
     "Package": "centerline",
@@ -685,11 +695,6 @@
     "MD5sum": "a9ee17d1ad9cea19d8312a05a11cd53d"
   },
   {
-    "Package": "cft",
-    "Version": "1.0.0",
-    "MD5sum": "9d08ab5cdf037f798428028039e076f4"
-  },
-  {
     "Package": "chessboard",
     "Version": "0.1",
     "MD5sum": "1f037c12af891c40c2ffc0cb0c4e68e1"
@@ -706,8 +711,8 @@
   },
   {
     "Package": "chirps",
-    "Version": "1.1",
-    "MD5sum": "a997bbbcbe414c4a3fa47a021b1a0c6c"
+    "Version": "2.0.0",
+    "MD5sum": "48de54d96c512fee5e9334b131fe304c"
   },
   {
     "Package": "cholera",
@@ -731,8 +736,8 @@
   },
   {
     "Package": "circuitscaper",
-    "Version": "0.1.1",
-    "MD5sum": "693dcfa2496bcf9ed265aa4aff9f4c4e"
+    "Version": "0.2.0",
+    "MD5sum": "24d661fd3b1d080228c1f353a59b46c2"
   },
   {
     "Package": "cisp",
@@ -756,13 +761,13 @@
   },
   {
     "Package": "clim4health",
-    "Version": "0.1.0",
-    "MD5sum": "0568694aa3c36d4852040fdce3be7618"
+    "Version": "0.1.1",
+    "MD5sum": "6140e32d208f29b41fb4f4e8106f872b"
   },
   {
     "Package": "ClimaRep",
-    "Version": "1.1",
-    "MD5sum": "e46a62406d50a231efdad0e7de22e406"
+    "Version": "1.2",
+    "MD5sum": "5dee70adae32d293c7caddfe40d052ff"
   },
   {
     "Package": "climateBR",
@@ -821,8 +826,8 @@
   },
   {
     "Package": "cnefetools",
-    "Version": "0.3.0",
-    "MD5sum": "a481c7fd796cc6853a3f768d090670bd"
+    "Version": "0.4.0",
+    "MD5sum": "a33d0dabcf92d951578111a4d38bf211"
   },
   {
     "Package": "cnmap",
@@ -861,8 +866,8 @@
   },
   {
     "Package": "CompositionalSR",
-    "Version": "1.5",
-    "MD5sum": "a6ea2b10cb484a9933d052863acf478a"
+    "Version": "1.6",
+    "MD5sum": "7a9dafbb848c21c0e6e13fc1c36c87ce"
   },
   {
     "Package": "concaveman",
@@ -873,6 +878,11 @@
     "Package": "conleyreg",
     "Version": "0.1.9",
     "MD5sum": "951878f7030ec9ed3dd836dd906f7f75"
+  },
+  {
+    "Package": "connectivity",
+    "Version": "0.1.0",
+    "MD5sum": "9386dc61faf8b15b7e6919bd1ef16fd0"
   },
   {
     "Package": "constrainedKriging",
@@ -903,11 +913,6 @@
     "Package": "CopernicusDEM",
     "Version": "1.0.5",
     "MD5sum": "701a932b401e11e3d384fedee8ab4450"
-  },
-  {
-    "Package": "CopernicusMarine",
-    "Version": "0.5.0",
-    "MD5sum": "a7a4f69cee5b7548936f768b1e26c451"
   },
   {
     "Package": "coreCT",
@@ -976,8 +981,8 @@
   },
   {
     "Package": "crstools",
-    "Version": "1.0.0",
-    "MD5sum": "cbaae1296ff408f6739eda6e653a186c"
+    "Version": "1.2.0",
+    "MD5sum": "2a54befa0b99c3d7cba2db8d6d50791d"
   },
   {
     "Package": "crsuggest",
@@ -1011,8 +1016,8 @@
   },
   {
     "Package": "csquares",
-    "Version": "0.1.0",
-    "MD5sum": "762e85075812d5802317eb0fabbc9e8d"
+    "Version": "0.1.1",
+    "MD5sum": "cdd28c53717866689c887f1364092d44"
   },
   {
     "Package": "ctmcmove",
@@ -1056,13 +1061,13 @@
   },
   {
     "Package": "dartR.popgen",
-    "Version": "1.2.2",
-    "MD5sum": "a7dadf329c67f979bd6c49c678d5c137"
+    "Version": "1.3.0",
+    "MD5sum": "2aab3772bbe8d2dbeacb451ed3940980"
   },
   {
     "Package": "dartR.spatial",
-    "Version": "1.2.2",
-    "MD5sum": "f9b6e7e34cfcd20cd5b7face0548d8ef"
+    "Version": "1.3.0",
+    "MD5sum": "7689da12bf6f6ffcfc919e85382ff572"
   },
   {
     "Package": "DAST",
@@ -1156,8 +1161,8 @@
   },
   {
     "Package": "Directional",
-    "Version": "8.0",
-    "MD5sum": "69df785c201ef1e5f6fb970cb0010931"
+    "Version": "8.1",
+    "MD5sum": "095af18a43418756b7df3b0f60ae6d2c"
   },
   {
     "Package": "disaggregation",
@@ -1178,6 +1183,11 @@
     "Package": "dispeRse",
     "Version": "1.1",
     "MD5sum": "69595eb5f6894892a8b27a3655db17b0"
+  },
+  {
+    "Package": "disperseR",
+    "Version": "0.1.0",
+    "MD5sum": "d79e8f531de29328e9a8b455d9dea711"
   },
   {
     "Package": "dissever",
@@ -1245,6 +1255,11 @@
     "MD5sum": "627e513f5bde2d1752ce5bff526224b2"
   },
   {
+    "Package": "DrivePlotR",
+    "Version": "0.2.0",
+    "MD5sum": "9a7bc36a885e0c3a3be97afcd1fc4e0b"
+  },
+  {
     "Package": "dsims",
     "Version": "1.0.6",
     "MD5sum": "f5d124b720714bf68b33d6953b5be4a5"
@@ -1261,8 +1276,8 @@
   },
   {
     "Package": "duckspatial",
-    "Version": "1.3.0",
-    "MD5sum": "dcc9f02a6348c2e7aca3f056a4728ad1"
+    "Version": "1.4.0",
+    "MD5sum": "9919f15472d7ea8116a264cc8a633990"
   },
   {
     "Package": "DWBmodelUN",
@@ -1345,6 +1360,11 @@
     "MD5sum": "05c5dd968b5441aa5e3b16573315d236"
   },
   {
+    "Package": "EEAaq",
+    "Version": "1.0.4",
+    "MD5sum": "fcb09d4ced386f5455083275a4b0d460"
+  },
+  {
     "Package": "EGRET",
     "Version": "3.0.12",
     "MD5sum": "e65fbde63415bf886b1816115d938005"
@@ -1401,8 +1421,8 @@
   },
   {
     "Package": "enmpa",
-    "Version": "0.2.5",
-    "MD5sum": "c79b2ee68dd3863e14d2db7bf956bf04"
+    "Version": "0.2.6",
+    "MD5sum": "384032a1ae6969c47e34044be205891a"
   },
   {
     "Package": "enmSdmX",
@@ -1436,13 +1456,13 @@
   },
   {
     "Package": "epiR",
-    "Version": "3.0.0",
-    "MD5sum": "023b13ed1994e232d6d96cbf4b7ccd12"
+    "Version": "3.0.1",
+    "MD5sum": "1b6baa0ae31627f598e16e1df17bd2f2"
   },
   {
     "Package": "episomer",
-    "Version": "3.0.35",
-    "MD5sum": "ad86d107a73ae223751aca3fcc71553c"
+    "Version": "4.2.2",
+    "MD5sum": "4a192eb2f334c9be1326a7c4c9f391b7"
   },
   {
     "Package": "epiviz",
@@ -1556,8 +1576,8 @@
   },
   {
     "Package": "fasterRaster",
-    "Version": "8.4.1.2",
-    "MD5sum": "1cea49c743b62c3fbea4059c1fb7dd50"
+    "Version": "8.4.1.4",
+    "MD5sum": "2ea4b2a24c0240474f1556c1f4bb7777"
   },
   {
     "Package": "fastfocal",
@@ -1666,8 +1686,8 @@
   },
   {
     "Package": "flownet",
-    "Version": "0.3.0",
-    "MD5sum": "8b4c35c55b4ade3f51c617b378e12adc"
+    "Version": "0.3.1",
+    "MD5sum": "263df77b7ac92f32c5c9b0e059d9df0d"
   },
   {
     "Package": "fmesher",
@@ -1736,8 +1756,8 @@
   },
   {
     "Package": "fude",
-    "Version": "0.4.1",
-    "MD5sum": "57c03a17b751e56bda1c647a1a45e0b0"
+    "Version": "0.4.2",
+    "MD5sum": "b827d1f3e2e292f34c23d4287629724b"
   },
   {
     "Package": "funbiogeo",
@@ -1746,8 +1766,8 @@
   },
   {
     "Package": "galah",
-    "Version": "2.3.0",
-    "MD5sum": "d0c2f413dd3b746da211994a6d2374c7"
+    "Version": "2.4.0",
+    "MD5sum": "37cebe980cff98c85ff6aadeac7c8327"
   },
   {
     "Package": "GapAnalysis",
@@ -1886,8 +1906,8 @@
   },
   {
     "Package": "GeoDensityR",
-    "Version": "0.2.0",
-    "MD5sum": "e117df9b64bc581e3ab6a40f4420dda4"
+    "Version": "0.2.2",
+    "MD5sum": "49b6959315d4a04ced268ccf0abdcea8"
   },
   {
     "Package": "geodimension",
@@ -1900,14 +1920,24 @@
     "MD5sum": "467ef8289cee321a9fddafefecb6638a"
   },
   {
+    "Package": "geodl",
+    "Version": "0.4.0",
+    "MD5sum": "18269b798901289a54dc9552154f0e42"
+  },
+  {
     "Package": "geodrawr",
     "Version": "2.0.0",
     "MD5sum": "8676d7b1bdcb5b92fb324b49ebbcf72d"
   },
   {
     "Package": "geoecu",
-    "Version": "0.4.1",
-    "MD5sum": "93a1b8a06866b686dcc72915a5cd901c"
+    "Version": "0.4.2",
+    "MD5sum": "dc50a0e1d2ddeda1eb1694df8e76f5bf"
+  },
+  {
+    "Package": "GeoEpiAI",
+    "Version": "0.1.0",
+    "MD5sum": "52274fb33717fb5a55595103a34e2ef9"
   },
   {
     "Package": "geofi",
@@ -2020,11 +2050,6 @@
     "MD5sum": "42de9a5d4912023f29a3929aa0912c0a"
   },
   {
-    "Package": "GeoRange",
-    "Version": "0.1.0",
-    "MD5sum": "248a8c03a11d0871d2649d3eabc6159f"
-  },
-  {
     "Package": "geos",
     "Version": "0.2.5",
     "MD5sum": "14e905bdcdab104c3f243b66d0c213c3"
@@ -2033,11 +2058,6 @@
     "Package": "geospatialsuite",
     "Version": "0.2.0",
     "MD5sum": "df7a50233e101ff6a1d7171472103e1e"
-  },
-  {
-    "Package": "geostan",
-    "Version": "0.8.2",
-    "MD5sum": "6c33f7b74d980ec4102e6d70184b64f6"
   },
   {
     "Package": "geostatsp",
@@ -2101,13 +2121,13 @@
   },
   {
     "Package": "ggincerta",
-    "Version": "0.2.1",
-    "MD5sum": "f0c1f9d33ba76e2ba9d9d58366d81359"
+    "Version": "0.2.2",
+    "MD5sum": "febae1872d91d4e7c3b3323295a7af69"
   },
   {
     "Package": "ggmapcn",
-    "Version": "0.3.0",
-    "MD5sum": "355c99d1d0e29b17d56378848009ebb7"
+    "Version": "0.3.1",
+    "MD5sum": "16595be3b1733ac2ae0a3d97280c612e"
   },
   {
     "Package": "ggmapinset",
@@ -2136,8 +2156,8 @@
   },
   {
     "Package": "GIFT",
-    "Version": "1.3.4",
-    "MD5sum": "41038ff2ca2120abee42d0320527abbd"
+    "Version": "1.3.5",
+    "MD5sum": "9e30c2561f4e27f5090bca80aef1e09d"
   },
   {
     "Package": "gimms",
@@ -2151,8 +2171,8 @@
   },
   {
     "Package": "giscoR",
-    "Version": "1.3.0",
-    "MD5sum": "008c96fd0f3077810e15a00373d5c8bc"
+    "Version": "1.3.1",
+    "MD5sum": "15cffebd7c476372cf3c3f5e6e91d21b"
   },
   {
     "Package": "GISINTEGRATION",
@@ -2236,8 +2256,8 @@
   },
   {
     "Package": "griddy",
-    "Version": "0.1.0",
-    "MD5sum": "fcbf136309833e77f62593fa4f850754"
+    "Version": "0.2.0",
+    "MD5sum": "1b881eca3f73d8941200806c4649f195"
   },
   {
     "Package": "gridHR",
@@ -2271,13 +2291,13 @@
   },
   {
     "Package": "gtfs2gps",
-    "Version": "2.1-4",
-    "MD5sum": "6201adb72c8b05b06c99cb736cc8ec25"
+    "Version": "3.0-0",
+    "MD5sum": "b6f4b1790fe27480b099efb7f46faa9d"
   },
   {
     "Package": "GTFShift",
-    "Version": "1.1.0",
-    "MD5sum": "1a2f844514a4b82b0796c44817b13fc8"
+    "Version": "1.2.0",
+    "MD5sum": "0606436c8159209e59621178f4cb9f1c"
   },
   {
     "Package": "gtfsrealtime",
@@ -2286,13 +2306,13 @@
   },
   {
     "Package": "gtfstools",
-    "Version": "2.0.0",
-    "MD5sum": "44331b270e62083f2b78b1badd918b15"
+    "Version": "2.0.1",
+    "MD5sum": "caa746c6dfc0dbee42cdb651c2a96659"
   },
   {
     "Package": "GTFSwizard",
-    "Version": "1.2.1",
-    "MD5sum": "962637da9b708ae0740fab8c04869727"
+    "Version": "1.2.2",
+    "MD5sum": "5bfe83c5ee75e84177cceb7feeebb6f7"
   },
   {
     "Package": "GWlasso",
@@ -2336,8 +2356,8 @@
   },
   {
     "Package": "h3sdm",
-    "Version": "0.1.7",
-    "MD5sum": "5524405e4fd4cbe3a53d24049d70a78b"
+    "Version": "0.1.9",
+    "MD5sum": "3a5821ec40fe408e178cf2f5070ee3e4"
   },
   {
     "Package": "habtools",
@@ -2386,8 +2406,8 @@
   },
   {
     "Package": "hexify",
-    "Version": "0.9.0",
-    "MD5sum": "cc44931f93c8610cf511b785226dbe59"
+    "Version": "0.9.1",
+    "MD5sum": "ad1f58810bddacdf17f17e1825a26dfe"
   },
   {
     "Package": "hgwrr",
@@ -2571,8 +2591,8 @@
   },
   {
     "Package": "ipdw",
-    "Version": "2.0-0",
-    "MD5sum": "993fd735413946e8356622fc90be63fa"
+    "Version": "3.0-0",
+    "MD5sum": "de63c4a00bcf1e197e8d4aebd753de5c"
   },
   {
     "Package": "IRexamples",
@@ -2671,8 +2691,8 @@
   },
   {
     "Package": "kuenm2",
-    "Version": "0.1.3",
-    "MD5sum": "58879a11fa6c5a90fb59e6b2a367453a"
+    "Version": "0.1.4",
+    "MD5sum": "1ef766695e14267db0e300bdc6b53f12"
   },
   {
     "Package": "LabourMarketAreas",
@@ -2701,8 +2721,8 @@
   },
   {
     "Package": "land4health",
-    "Version": "0.3.0",
-    "MD5sum": "cf23b6ff02eea5e1ee5f5f03d47df141"
+    "Version": "0.3.2",
+    "MD5sum": "720c440e4eff7c751416ca4583aef648"
   },
   {
     "Package": "LandComp",
@@ -2761,8 +2781,8 @@
   },
   {
     "Package": "lczexplore",
-    "Version": "0.1.1",
-    "MD5sum": "5143da44e4f1f03abbc23c26ee99316e"
+    "Version": "0.1.2",
+    "MD5sum": "6a290c264382bc1d4bf32894d2c893db"
   },
   {
     "Package": "ldmppr",
@@ -2801,13 +2821,13 @@
   },
   {
     "Package": "letsR",
-    "Version": "6.0",
-    "MD5sum": "8ca01ee1116aff8437fb1628ab0fe51e"
+    "Version": "6.1",
+    "MD5sum": "63a58b72113097c41ac07d1587e24501"
   },
   {
     "Package": "lgcp",
-    "Version": "2.0-1",
-    "MD5sum": "45e2e4030675de3e2c6e22eddb7c580f"
+    "Version": "2.0-2",
+    "MD5sum": "30dd80c348ce1e2b0913e93da2202410"
   },
   {
     "Package": "lidaRtRee",
@@ -2823,6 +2843,11 @@
     "Package": "lifeR",
     "Version": "1.0.3",
     "MD5sum": "b5fbe82c85b5d6d734a47e59b9ec14e7"
+  },
+  {
+    "Package": "lightson",
+    "Version": "0.2.0",
+    "MD5sum": "f820390b7f32907c83bd26954bfb25d7"
   },
   {
     "Package": "linemap",
@@ -2935,6 +2960,11 @@
     "MD5sum": "269132a08a6e2876a6eedbd1268c2f89"
   },
   {
+    "Package": "MapGAM",
+    "Version": "1.4",
+    "MD5sum": "475a559782bf71b07de8d5a16e826eea"
+  },
+  {
     "Package": "mapgl",
     "Version": "0.5.2",
     "MD5sum": "bba275c1c03effae01e2b3f5b7e14589"
@@ -3026,8 +3056,13 @@
   },
   {
     "Package": "mapSpain",
-    "Version": "1.2.1",
-    "MD5sum": "500411bdff2f85cd19ad2135f0880467"
+    "Version": "1.3.0",
+    "MD5sum": "3d03c0f9afdcdc90b99d4647eff982ec"
+  },
+  {
+    "Package": "mapSpainHist",
+    "Version": "0.1.0",
+    "MD5sum": "7cbc943d390d6fd113087378b734a3f3"
   },
   {
     "Package": "mapsRinteractive",
@@ -3071,8 +3106,8 @@
   },
   {
     "Package": "MatchingPursuit",
-    "Version": "1.3.0",
-    "MD5sum": "35641061cb8e74b7d7f25d3fbb780405"
+    "Version": "1.4.1",
+    "MD5sum": "428f9ffcb7da44d8533e24e237e42a75"
   },
   {
     "Package": "maxlike",
@@ -3131,8 +3166,8 @@
   },
   {
     "Package": "metaweave",
-    "Version": "0.4.1",
-    "MD5sum": "894db97a3c36eb1ba8593eccfe44a23e"
+    "Version": "1.0.0",
+    "MD5sum": "a766649f9f6a0768fe98d677a805606d"
   },
   {
     "Package": "meteo",
@@ -3161,8 +3196,8 @@
   },
   {
     "Package": "MetricGraph",
-    "Version": "1.6.0",
-    "MD5sum": "4a07d5c3c9718ad7ad5fdfcf62d73e30"
+    "Version": "1.7.0",
+    "MD5sum": "811f06c0ff257a6abce84a07c445ca23"
   },
   {
     "Package": "metrictrails",
@@ -3181,8 +3216,8 @@
   },
   {
     "Package": "mgwrsar",
-    "Version": "1.4.1",
-    "MD5sum": "9e61c7c98d1140ad4e15be5dac63890c"
+    "Version": "1.4.4",
+    "MD5sum": "294cd766ad22c9cabf8a76647ff7f6a6"
   },
   {
     "Package": "MIAmaxent",
@@ -3271,8 +3306,8 @@
   },
   {
     "Package": "mop",
-    "Version": "0.1.4",
-    "MD5sum": "297cd8d01d6833c89e99300a523d1e55"
+    "Version": "0.1.5",
+    "MD5sum": "d12fa851b29643d8be6b259f49c424fb"
   },
   {
     "Package": "motif",
@@ -3341,8 +3376,8 @@
   },
   {
     "Package": "multiScaleR",
-    "Version": "0.7.2",
-    "MD5sum": "6996be3691f27f945376f6388b40558b"
+    "Version": "1.0.1",
+    "MD5sum": "704373d04e22e490ad54166db09417bb"
   },
   {
     "Package": "MultiscaleSCP",
@@ -3366,8 +3401,8 @@
   },
   {
     "Package": "naijR",
-    "Version": "0.7.0",
-    "MD5sum": "93778ac528e3d3450e3b74bf97ea6916"
+    "Version": "0.7.1",
+    "MD5sum": "38213f951c11c1c35183572cdf3b7343"
   },
   {
     "Package": "ncdfgeom",
@@ -3391,8 +3426,8 @@
   },
   {
     "Package": "neotoma2",
-    "Version": "1.1.0",
-    "MD5sum": "d453c0a612131574b0b531c83a9a6b91"
+    "Version": "1.1.1",
+    "MD5sum": "99819eb9068f22670b93121d519fa412"
   },
   {
     "Package": "NetLogoR",
@@ -3426,8 +3461,8 @@
   },
   {
     "Package": "nichevol",
-    "Version": "0.1.20",
-    "MD5sum": "564a2c0a9c1ca52f9c13a1924c8d8279"
+    "Version": "0.1.21",
+    "MD5sum": "63d07069c42e67b34844f306c4a4b3a4"
   },
   {
     "Package": "nimblewomble",
@@ -3441,8 +3476,8 @@
   },
   {
     "Package": "nlrx",
-    "Version": "0.4.6",
-    "MD5sum": "b432ad758763c3f3f3cd3e1a9f5761fb"
+    "Version": "0.5.0",
+    "MD5sum": "bd9313a09f7dcf5e8d4b5b9e6d32af19"
   },
   {
     "Package": "nngeo",
@@ -3515,11 +3550,6 @@
     "MD5sum": "72fa87076d754a2b89e3ca2effec2d80"
   },
   {
-    "Package": "ohsome",
-    "Version": "0.2.2",
-    "MD5sum": "af0841a0dd6f863b121d7457f62bd5a2"
-  },
-  {
     "Package": "ohun",
     "Version": "1.0.5",
     "MD5sum": "c56cf04f4aec61df2d7498bb5c648a92"
@@ -3536,8 +3566,8 @@
   },
   {
     "Package": "openairmaps",
-    "Version": "0.10.1",
-    "MD5sum": "5c55413ff20412976365980565d10d3d"
+    "Version": "0.11.0",
+    "MD5sum": "c0fa8c462cae7ef5a7adfb193cb9cc22"
   },
   {
     "Package": "opendatatoronto",
@@ -3586,8 +3616,8 @@
   },
   {
     "Package": "osmnxr",
-    "Version": "0.1.2",
-    "MD5sum": "c5ff3c531d0619ca14508f1daab2ca21"
+    "Version": "0.1.6",
+    "MD5sum": "490bf0e0821640dd834f8ade865d272f"
   },
   {
     "Package": "OSMscale",
@@ -3716,8 +3746,8 @@
   },
   {
     "Package": "pdokr",
-    "Version": "0.1.0",
-    "MD5sum": "99fedee300b59e506628b96e099d2478"
+    "Version": "0.2.0",
+    "MD5sum": "48a8947debd22b9463541b71b814d745"
   },
   {
     "Package": "pep725",
@@ -3766,13 +3796,13 @@
   },
   {
     "Package": "phyloregion",
-    "Version": "1.0.9",
-    "MD5sum": "d187f962994a7662e77573e98607d1e6"
+    "Version": "2.1.0",
+    "MD5sum": "b162ea632a61af8dca3878bc7b20a575"
   },
   {
     "Package": "phylospatial",
-    "Version": "1.6.0",
-    "MD5sum": "f7cb00e21ee16ebfc50bdd4882849ed9"
+    "Version": "1.7.0",
+    "MD5sum": "22972dbbe6c6b8c836c97665bb0cb26c"
   },
   {
     "Package": "PhysMove",
@@ -3921,13 +3951,13 @@
   },
   {
     "Package": "prior3D",
-    "Version": "0.1.6",
-    "MD5sum": "aaa7877c7472711ef9501e951dd96843"
+    "Version": "0.1.8",
+    "MD5sum": "a733968774e349101d3a3a954502b312"
   },
   {
     "Package": "priorCON",
-    "Version": "0.1.8",
-    "MD5sum": "567b35ea7950bfbd1c1daeee599a5b91"
+    "Version": "0.1.9",
+    "MD5sum": "4a5c0bb4f3e002cdb786f9469663893a"
   },
   {
     "Package": "prioritizr",
@@ -4025,14 +4055,9 @@
     "MD5sum": "1211fc8b08ec5d5de8c4233954dbf986"
   },
   {
-    "Package": "r4pde",
-    "Version": "0.2.2",
-    "MD5sum": "e4bcfb78099c1371c6386be089786134"
-  },
-  {
     "Package": "r5r",
-    "Version": "2.4.0",
-    "MD5sum": "d4ebddfe4f4a2f2f4f29c68f250aed75"
+    "Version": "2.5.0",
+    "MD5sum": "e92f5a5149120b3a1686aba8c9386140"
   },
   {
     "Package": "r5rgui",
@@ -4160,6 +4185,11 @@
     "MD5sum": "49b7ac3f78811d53ad9348b3b1434009"
   },
   {
+    "Package": "rcamelspe",
+    "Version": "0.1.0",
+    "MD5sum": "1ff74ff2b9ab4488a992b7e0f1b546c2"
+  },
+  {
     "Package": "rcarbon",
     "Version": "1.5.2",
     "MD5sum": "6e5584d3ccd4680d7263bef6f20d761c"
@@ -4281,8 +4311,8 @@
   },
   {
     "Package": "reems",
-    "Version": "0.1.0",
-    "MD5sum": "64d048679abfacb6bca3f62b453ecfc4"
+    "Version": "0.1.1",
+    "MD5sum": "356af50dbdd83bbbb588d3ea469883c7"
   },
   {
     "Package": "ref.ICAR",
@@ -4296,8 +4326,8 @@
   },
   {
     "Package": "regional",
-    "Version": "0.4.4",
-    "MD5sum": "25b61180d13c4ccef26ec5d4ee795272"
+    "Version": "0.5.1",
+    "MD5sum": "12331353b9ad8ed7aad9d53a791d2691"
   },
   {
     "Package": "remap",
@@ -4306,8 +4336,8 @@
   },
   {
     "Package": "remote",
-    "Version": "1.2.3",
-    "MD5sum": "a38aa569aa8496a48468b7ac9d3f0469"
+    "Version": "1.3.0",
+    "MD5sum": "746b5fe8540d497cc5e2421a79458199"
   },
   {
     "Package": "reproj",
@@ -4321,8 +4351,8 @@
   },
   {
     "Package": "rerddapXtracto",
-    "Version": "1.2.5",
-    "MD5sum": "1df626eb0a28a0375b4659ccc5ea576e"
+    "Version": "1.3.0",
+    "MD5sum": "cca62fa8ce5a63f6d3935eaf76a87fbb"
   },
   {
     "Package": "resourcecode",
@@ -4363,6 +4393,11 @@
     "Package": "RGDrivers",
     "Version": "0.1.0",
     "MD5sum": "eb51786c10b4515c9f3aa6bb7170cf3c"
+  },
+  {
+    "Package": "rGEDI",
+    "Version": "0.6.1",
+    "MD5sum": "3e54cac4f7dd94581136fb54d341ff57"
   },
   {
     "Package": "rgeoda",
@@ -4421,8 +4456,8 @@
   },
   {
     "Package": "RKaggle",
-    "Version": "0.1.1",
-    "MD5sum": "ad4acf12f65927d06cf96644e615df28"
+    "Version": "0.1.2",
+    "MD5sum": "a7534e850859e5f5231efe1b77b4f37a"
   },
   {
     "Package": "rKIN",
@@ -4540,6 +4575,11 @@
     "MD5sum": "d7b1e73f87e43bdd96502b7ac3360bb4"
   },
   {
+    "Package": "rpisco",
+    "Version": "0.1.0",
+    "MD5sum": "d86dc4dd3e15a9cee5337dc50ee266bc"
+  },
+  {
     "Package": "rpostgis",
     "Version": "1.6.0",
     "MD5sum": "424d126eac878a8025fc4442973565f4"
@@ -4640,6 +4680,11 @@
     "MD5sum": "874ee9fa7f9e08f8e7f6aed30b59ddf1"
   },
   {
+    "Package": "rWCVP",
+    "Version": "1.3.1",
+    "MD5sum": "40e8ddc927f7d0c70fee3fdf964b9b50"
+  },
+  {
     "Package": "rWind",
     "Version": "1.2.0",
     "MD5sum": "9602da8fbc23b54b3fc19fee15853344"
@@ -4688,6 +4733,11 @@
     "Package": "sampbias",
     "Version": "2.0.0",
     "MD5sum": "d9305eac24f2b4e6b0b6de11030fbbca"
+  },
+  {
+    "Package": "SamsaRaLight",
+    "Version": "1.1.0",
+    "MD5sum": "e834f1e733ee70200a26cbb70257a526"
   },
   {
     "Package": "sapo",
@@ -4781,8 +4831,8 @@
   },
   {
     "Package": "SDPDmod",
-    "Version": "0.0.8",
-    "MD5sum": "9738762900733852ffb8791d8d017d98"
+    "Version": "0.0.9",
+    "MD5sum": "43d2ce1572fe0af2bbf2762a4ae54c7a"
   },
   {
     "Package": "sdsfun",
@@ -4791,8 +4841,8 @@
   },
   {
     "Package": "SeaGraphs",
-    "Version": "0.1.3",
-    "MD5sum": "cc2ee936b3ae783c3f3145a1f51751e1"
+    "Version": "0.1.4",
+    "MD5sum": "cb704dcaa905b4f5d34cae9462aa1b8a"
   },
   {
     "Package": "SEAHORS",
@@ -4816,13 +4866,13 @@
   },
   {
     "Package": "secr",
-    "Version": "5.5.1",
-    "MD5sum": "a8b64494addcb2d47ebc19e16af440ed"
+    "Version": "5.6.1",
+    "MD5sum": "a388e708f4581eb4315a91f627e778ee"
   },
   {
     "Package": "secrdesign",
-    "Version": "2.10.3",
-    "MD5sum": "9a53c4c305f49018a907ef7913ac752a"
+    "Version": "2.10.4",
+    "MD5sum": "82b3f3afb8b6d6532f948b146a448169"
   },
   {
     "Package": "secrlinear",
@@ -4908,11 +4958,6 @@
     "Package": "sftrack",
     "Version": "0.5.5",
     "MD5sum": "15fbe3079627c560105ead9690cda04e"
-  },
-  {
-    "Package": "sgapi",
-    "Version": "1.1.2",
-    "MD5sum": "9cf792b582c9423f535d3ff749d2bbdd"
   },
   {
     "Package": "sgsR",
@@ -5003,6 +5048,11 @@
     "Package": "slopes",
     "Version": "2.0.0",
     "MD5sum": "5f36237012fa751902c5ba7aabbf26b3"
+  },
+  {
+    "Package": "SLspatial",
+    "Version": "1.0.0",
+    "MD5sum": "04f376cbd9ba679cdb5031fae05e1d0d"
   },
   {
     "Package": "slxr",
@@ -5161,8 +5211,8 @@
   },
   {
     "Package": "spatialising",
-    "Version": "0.6.2",
-    "MD5sum": "b24bd5fa7df59611585b5b7f9f219d8a"
+    "Version": "1.0.0",
+    "MD5sum": "c671c207f995baf78301e484794b8bfd"
   },
   {
     "Package": "SpatialKDE",
@@ -5171,8 +5221,8 @@
   },
   {
     "Package": "spatialkit",
-    "Version": "2.0.0",
-    "MD5sum": "4e0449a0ca550f751a20c94e62e42f3e"
+    "Version": "3.0.0",
+    "MD5sum": "75373acfeb48ac8189d5ea6b61ff11d7"
   },
   {
     "Package": "SpatialPosition",
@@ -5241,8 +5291,8 @@
   },
   {
     "Package": "spdep",
-    "Version": "1.4-2",
-    "MD5sum": "a7e843a3050ac31a114f7d68cc7d2599"
+    "Version": "1.4-3",
+    "MD5sum": "cb680130041f8d8f5433a56ea4eab948"
   },
   {
     "Package": "spdgp",
@@ -5296,8 +5346,8 @@
   },
   {
     "Package": "spmodel",
-    "Version": "0.14.0",
-    "MD5sum": "40837db5926af53c9868a0af1bf8d483"
+    "Version": "0.15.0",
+    "MD5sum": "0a50f3d4ea9bc4100b207993847b7621"
   },
   {
     "Package": "spmoran",
@@ -5376,8 +5426,8 @@
   },
   {
     "Package": "SSIMmap",
-    "Version": "0.4.0",
-    "MD5sum": "37d9958f83178dcb6cd972ea3b6a159a"
+    "Version": "0.4.3",
+    "MD5sum": "5fcf8c59e0d319accd3d46b122cebb51"
   },
   {
     "Package": "ssmooth",
@@ -5386,8 +5436,8 @@
   },
   {
     "Package": "SSN2",
-    "Version": "0.4.0",
-    "MD5sum": "d95b289563ab8952841eb7f3715cdb56"
+    "Version": "0.5.0",
+    "MD5sum": "29f1ed9c448ac5d94fe2189af1d009e0"
   },
   {
     "Package": "SSNbayes",
@@ -5416,8 +5466,8 @@
   },
   {
     "Package": "stars",
-    "Version": "0.7-3",
-    "MD5sum": "5de2bee88edeb66ddd4f40a76f22bf28"
+    "Version": "0.7-4",
+    "MD5sum": "a61474bd3acf11147603dc28d6349253"
   },
   {
     "Package": "starsExtra",
@@ -5490,6 +5540,11 @@
     "MD5sum": "710f3b7a6d8f8a272b2c229cff9b99e8"
   },
   {
+    "Package": "streetlamp",
+    "Version": "0.2.0",
+    "MD5sum": "8d9a9c9800efc4054864bf412b7e0141"
+  },
+  {
     "Package": "streetscape",
     "Version": "1.0.5",
     "MD5sum": "c11d30c9d3aac986a16389c08b3bf400"
@@ -5521,8 +5576,8 @@
   },
   {
     "Package": "supercells",
-    "Version": "1.0.0",
-    "MD5sum": "22180e8ddf3bc1e6ba714c86546e36f5"
+    "Version": "2.0.1",
+    "MD5sum": "cf79b3354d6f15bbe021e86ac1013a88"
   },
   {
     "Package": "SurfaceTortoise",
@@ -5546,18 +5601,18 @@
   },
   {
     "Package": "svyLocAdj",
-    "Version": "1.0.1",
-    "MD5sum": "e58aa4f001871c421b36a3a6be1a2285"
+    "Version": "1.0.2",
+    "MD5sum": "487adca771ddd1564f1b2fecdee56799"
   },
   {
     "Package": "swash",
-    "Version": "3.0.2",
-    "MD5sum": "53b494a1224ea0e7e8dd35ff0e1cd0dd"
+    "Version": "3.1.0",
+    "MD5sum": "b2236c0e28c9ac19e75edda3bc7d8ce5"
   },
   {
     "Package": "swfscDAS",
-    "Version": "0.6.4",
-    "MD5sum": "b288d30bdca57c7130a9b4d0700f5a11"
+    "Version": "0.7.0",
+    "MD5sum": "5437f5320ee4b61bd943dc6b37e9f4d5"
   },
   {
     "Package": "swfscMisc",
@@ -5596,8 +5651,8 @@
   },
   {
     "Package": "tectonicr",
-    "Version": "0.4.9",
-    "MD5sum": "260e14af30897c4693f1b5c5f7ccf2f8"
+    "Version": "0.4.10",
+    "MD5sum": "b785430c81caa41ae77b6ceaa745e073"
   },
   {
     "Package": "tejoR",
@@ -5616,8 +5671,8 @@
   },
   {
     "Package": "terra",
-    "Version": "1.9-50",
-    "MD5sum": "e9eb3ad3d15afc7e1f872fb7f50ced94"
+    "Version": "1.9-60",
+    "MD5sum": "7201ba70b47c49a1ddb189c57aad8339"
   },
   {
     "Package": "terrainr",
@@ -5641,8 +5696,8 @@
   },
   {
     "Package": "tidycensuskr",
-    "Version": "0.3.0",
-    "MD5sum": "b04849c333c2de5271dd2ddd11c88baf"
+    "Version": "0.4.2",
+    "MD5sum": "ac338ee4b1d41a5c842518043ec4a5e0"
   },
   {
     "Package": "tidycountries",
@@ -5656,8 +5711,8 @@
   },
   {
     "Package": "tidypopgen",
-    "Version": "0.4.4",
-    "MD5sum": "e5e594d55fe8e64644046fc83a99079d"
+    "Version": "1.1.0",
+    "MD5sum": "d30d7183b3c7d94a81ba5bef40e56ff3"
   },
   {
     "Package": "tidyrgee",
@@ -5671,8 +5726,8 @@
   },
   {
     "Package": "tidyterra",
-    "Version": "1.3.0",
-    "MD5sum": "d8937e09879849fc727241eec4dfcdb8"
+    "Version": "1.3.1",
+    "MD5sum": "f7134a56dc0ba7ace86d0b286dde4c85"
   },
   {
     "Package": "tidytransit",
@@ -5700,14 +5755,19 @@
     "MD5sum": "ba9fc42600430279289c1665adb6280e"
   },
   {
+    "Package": "timescapes",
+    "Version": "0.1.0",
+    "MD5sum": "971292d57d5e4b5adf69c380e178e4e5"
+  },
+  {
     "Package": "tinytiger",
     "Version": "0.0.12",
     "MD5sum": "b976f77a7529047517778d3e7ab84dc3"
   },
   {
     "Package": "tinyVAST",
-    "Version": "1.6.3",
-    "MD5sum": "ecc210aec2df95d5536f4282438a00f3"
+    "Version": "1.6.4",
+    "MD5sum": "09ad7d55012d8a85041c45055c5c47a7"
   },
   {
     "Package": "tmap",
@@ -5756,8 +5816,8 @@
   },
   {
     "Package": "tongfen",
-    "Version": "0.3.9",
-    "MD5sum": "85d8e78737037ca6774f6ddf60565964"
+    "Version": "0.4.0",
+    "MD5sum": "a05ee2e7d7b28d71bf78cefabee37bcf"
   },
   {
     "Package": "topocast",
@@ -5816,8 +5876,8 @@
   },
   {
     "Package": "transittraj",
-    "Version": "1.1.0",
-    "MD5sum": "2372f8cc197042507d179e42e5735154"
+    "Version": "1.2.0",
+    "MD5sum": "ebff64e48e699e05bfc2337573f048ee"
   },
   {
     "Package": "traveltime",
@@ -5851,8 +5911,8 @@
   },
   {
     "Package": "trip",
-    "Version": "1.10.0",
-    "MD5sum": "26c10c07e5fb27874d404d0d9c529352"
+    "Version": "1.10.1",
+    "MD5sum": "5b45ac56044f6244d2df629e5dfd6652"
   },
   {
     "Package": "TroublemakeR",
@@ -5945,9 +6005,14 @@
     "MD5sum": "34aebf111423355a678666e3e9a1653b"
   },
   {
+    "Package": "vantorr",
+    "Version": "0.3.0",
+    "MD5sum": "523c309213a2cedb1c431e0ac93418a1"
+  },
+  {
     "Package": "vapour",
-    "Version": "0.16.0",
-    "MD5sum": "775e9604d0221e81558027d009a6ed1c"
+    "Version": "0.20.0",
+    "MD5sum": "184dbc8017917d6da4eea252147688bb"
   },
   {
     "Package": "varunayan",
@@ -5960,6 +6025,11 @@
     "MD5sum": "9d4a728471227407834d77bf4f63fe93"
   },
   {
+    "Package": "vayuayan",
+    "Version": "0.3.0",
+    "MD5sum": "e7521eb9fc335591249295add8b7644a"
+  },
+  {
     "Package": "vectorsurvR",
     "Version": "1.6.3",
     "MD5sum": "18902650e3374b4b3042a9ebb47484dc"
@@ -5968,11 +6038,6 @@
     "Package": "vein",
     "Version": "1.6.0",
     "MD5sum": "dcc140ebcc1c3f369eeffafce6698d49"
-  },
-  {
-    "Package": "velociraptr",
-    "Version": "1.1.0",
-    "MD5sum": "b3807f49aecf9ca5e746a312a9e46df4"
   },
   {
     "Package": "vietnameseConverter",
@@ -6015,6 +6080,11 @@
     "MD5sum": "ef1f1216db2d61a8fcc37f1e725fea36"
   },
   {
+    "Package": "walkability",
+    "Version": "0.1.0",
+    "MD5sum": "5b0edfc491087ba011a18e1159097a51"
+  },
+  {
     "Package": "walkboutr",
     "Version": "0.6.0",
     "MD5sum": "8386a3709bed04e35c6f34301945d711"
@@ -6025,9 +6095,19 @@
     "MD5sum": "a49991269f1133367da05af3ec7e33d9"
   },
   {
+    "Package": "water",
+    "Version": "1.0",
+    "MD5sum": "47b76a572ad821701964a60deabdbc0e"
+  },
+  {
     "Package": "WaterBalanceR",
     "Version": "0.1.22",
     "MD5sum": "32a186b925e788c49ad0c8d0533785a9"
+  },
+  {
+    "Package": "Watersheds",
+    "Version": "1.2.0",
+    "MD5sum": "8d9fe40fbfc819ea19b2a600c15da614"
   },
   {
     "Package": "waver",
@@ -6131,8 +6211,8 @@
   },
   {
     "Package": "wkpool",
-    "Version": "0.4.0",
-    "MD5sum": "bfefc0dbae06822dfe65f517ab417f0b"
+    "Version": "0.5.0",
+    "MD5sum": "3411d63dd0adab1f02edcde1647d31db"
   },
   {
     "Package": "WorldMapR",
@@ -6141,8 +6221,8 @@
   },
   {
     "Package": "worldmet",
-    "Version": "1.1.0",
-    "MD5sum": "02feb027c42b4fee2894147b7f5d80c5"
+    "Version": "1.2.0",
+    "MD5sum": "ee6ccb7c4026f4e52b23f239172e8192"
   },
   {
     "Package": "wpeR",
@@ -6151,8 +6231,8 @@
   },
   {
     "Package": "xaci",
-    "Version": "0.1.0",
-    "MD5sum": "9430b44433f5df80bf57338a859dd67c"
+    "Version": "1.1.0",
+    "MD5sum": "70b442a0a332b4b8a7cff6a3a6dc47a5"
   },
   {
     "Package": "xnicher",
